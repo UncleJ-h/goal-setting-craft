@@ -49,6 +49,7 @@ API credits would be used for open-source maintenance work, including:
 - Core artifact: `SKILL.md`
 - Validation artifact: `scripts/validate-goal.md`
 - Examples: `examples/`
+- Maintainer workflow examples: Codex PR review and release preparation
 - References: `references/`
 - Contribution guide: `CONTRIBUTING.md`
 - CI: `.github/workflows/ci.yml`
@@ -58,7 +59,6 @@ API credits would be used for open-source maintenance work, including:
 Near-term maintenance priorities:
 
 1. Add an executable heuristic validator that catches obvious goal-contract omissions.
-2. Expand real-world examples for PR review, release workflows, data migrations, and frontend QA.
+2. Expand real-world examples for data migrations and frontend QA.
 3. Add runtime-specific templates for Codex `/goal`, OpenClaw, and Cursor.
 4. Track failure modes reported by users and convert accepted cases into regression examples.
-

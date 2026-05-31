@@ -30,7 +30,7 @@ That happened on 2026-05-09. This skill is what was missing.
 
 ## What is this
 
-`goal-setting-craft` is a Claude Code / Codex **Skill** (description-based, not a slash command). Its job is to turn a vague human ask — "ship a high-end website", "fix the auth", "make it look better" — into a self-contained, machine-verifiable **goal contract** that an autonomous agent can execute against without drifting, gaming the metric, or burning your wallet at a human authorization boundary.
+`goal-setting-craft` is a Claude Code / Codex **Skill** (description-based, not a slash command). Its job is to turn a vague human ask — "ship a high-end website", "fix the auth", "review this PR", "cut a release" — into a self-contained, machine-verifiable **goal contract** that an autonomous agent can execute against without drifting, gaming the metric, or burning your wallet at a human authorization boundary.
 
 The deliverable of this skill is one well-formed goal block, not a longer prompt. Most of the value is in the scoreboard, the guardrails, and the human-gate semantics — not the eloquence of the objective sentence.
 
@@ -203,11 +203,13 @@ Detailed references with quotes and page numbers live under [`references/`](./re
 
 ## Examples
 
-Three progressive examples in [`examples/`](./examples/):
+Maintainer workflow examples in [`examples/`](./examples/):
 
 1. [`01-minimal-test.md`](./examples/01-minimal-test.md) — Smallest meaningful goal (single failing test).
 2. [`02-real-task.md`](./examples/02-real-task.md) — Real refactor task (auth module, pass existing tests).
 3. [`03-complex-task.md`](./examples/03-complex-task.md) — The 8.4M-token case, before and after.
+4. [`04-codex-pr-review.md`](./examples/04-codex-pr-review.md) — Maintainer-grade PR review without unauthorized GitHub writes.
+5. [`05-release-workflow.md`](./examples/05-release-workflow.md) — Release-candidate preparation with tag/publish gates.
 
 Each example shows: the original bad goal, why it fails, the corrected goal with all six iron rules satisfied, and what you'd see the agent actually do.
 

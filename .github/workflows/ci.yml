@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate skill package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f SKILL.md
+          test -f CONTRIBUTING.md
+          test -f LICENSE
+          test -f scripts/validate-goal.md
+
+      - name: Check Skill frontmatter
+        run: |
+          grep -q '^name: goal-setting-craft$' SKILL.md
+          grep -q '^description:' SKILL.md
+          grep -q '^license: MIT$' SKILL.md
+
+      - name: Check examples exist
+        run: |
+          test "$(find examples -maxdepth 1 -name '*.md' | wc -l)" -ge 3
+
+      - name: Check core rule anchors
+        run: |
+          grep -q 'Iron Rule 4: Human Gate = Hard Pause' SKILL.md
+          grep -q '8,456,391 tokens' README.md
+          grep -q 'Codex /goal' README.md
+

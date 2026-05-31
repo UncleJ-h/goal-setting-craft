@@ -2,6 +2,17 @@
 
 > A discipline for writing goals that AI agents can actually execute against — without burning your token budget in a `PENDING` loop.
 
+Maintained by [UncleJ-h](https://github.com/UncleJ-h). MIT licensed. Built for Codex `/goal`, Claude Code long tasks, OpenClaw tasks, and custom agent harnesses.
+
+## Maintainer quick links
+
+- [`SKILL.md`](./SKILL.md) — runtime-facing skill contract.
+- [`scripts/validate-goal.md`](./scripts/validate-goal.md) — pre-flight checklist for goal contracts.
+- [`examples/`](./examples/) — bad-goal / good-goal examples.
+- [`references/`](./references/) — theory, failure modes, portability notes.
+- [`docs/CODEX_FOR_OPEN_SOURCE.md`](./docs/CODEX_FOR_OPEN_SOURCE.md) — concise evidence packet for Codex for Open Source / maintainer grant contexts.
+- [`CONTRIBUTING.md`](./CONTRIBUTING.md) — how to report failure modes or contribute runtime ports.
+
 ```
 ┌──────────────────────────────────────────────────────────────┐
 │  Codex /goal run terminated by user.                         │
